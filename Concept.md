@@ -1,5 +1,6 @@
 # CONCEPT
-Players take the role of a bounty hunter as they travel across the galaxy taking on missions on a variety of worlds in search of the best gear and weapons they can get their hands on.
+Players take the role of a bounty hunter as they travel across the galaxy taking on missions on a variety of unique science-fiction worlds in search of the best gear and weapons they can get their hands on.
+
 # GAME PILLARS
 1.	Choose your own difficulty: Players choose what challenges they wish to take on to earn the rewards they want.
 2.	Combat: Fast-paced combat against a variety of enemies with powerful guns.
