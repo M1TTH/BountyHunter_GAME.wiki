@@ -5,19 +5,22 @@ When the player starts a game, they start in their ship. The ship is where the p
 ![starmapv2](https://user-images.githubusercontent.com/64457699/81387965-286c1200-914a-11ea-9ff8-b96fcb10c1bc.png)
 ---
 ## Playable Worlds
+-- In-development
 ### **Orion Facility** 
 * **Objective:** Eliminate the target. 
 * **Bonus Objective:** Find all hidden rooms. 
-* Description: A high-security technological facility filled with robots. You have been asked to kill the leader of this facility.
+* **Description:** A rusting factory filled with robotic enemies. The leader of this facility has a bounty on his head.
 ### Verdania
-* **Objective:** Retrieve the artifacts.
-* **Bonus Objective:** Kill all enemies.
-* **Description:** A lush world covered in forests that hide the ruins of an alien culture. You are asked by a scientific institution to plumb the depths for valuable alien artifacts.
-### Tytos Platform
+* **Objective:** Steal the secret recipe.
+* **Bonus Objective:** Start a bar fight.
+* **Description:** A metropolitan world visited by humans and aliens. The client of this mission asks you to steal an important data pad from deep within a human laboratory.
+### Space Platform D9
 * **Objective:** Plant explosives.
-* **Bonus Objective:** Release captured creatures and kill them.
-* **Description:** A space platform inhabited by a mercenary group. A rival group has hired you destroy the platform entirely to rid themselves of their enemies.
-### Cryon III
+* **Bonus Objective:** Retrieve data pads.
+* **Description:** A space platform infested by a mysterious alien race. You have been hired to destroy the station by planting explosives at key locations.
+
+-- Optional levels
+### Cryon
 * **Objective:** Kill all enemies.
 * **Bonus Objective:** Destroy the hidden satellite.
 * **Description:** A frozen planet besieged by freezing ice storms. You have been hired to massacre a secret colony hiding on this planet.
@@ -39,6 +42,7 @@ Examples:
 Each level contains a different set of hazards.
 Examples:
 * Security Laser Fields
+* Conveyor Belts
 * Spiked Floors/Walls
 * Giant Carnivorous Plants
 * Acid Pools
